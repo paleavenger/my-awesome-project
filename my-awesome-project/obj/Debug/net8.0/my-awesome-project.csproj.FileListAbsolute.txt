@@ -1,0 +1,14 @@
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\bin\Debug\net8.0\my-awesome-project.exe
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\bin\Debug\net8.0\my-awesome-project.deps.json
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\bin\Debug\net8.0\my-awesome-project.runtimeconfig.json
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\bin\Debug\net8.0\my-awesome-project.dll
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\bin\Debug\net8.0\my-awesome-project.pdb
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.AssemblyInfoInputs.cache
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.AssemblyInfo.cs
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.csproj.CoreCompileInputs.cache
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.dll
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\refint\my-awesome-project.dll
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.pdb
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\my-awesome-project.genruntimeconfig.cache
+C:\Users\pale_avenger\RiderProjects\my-awesome-project\my-awesome-project\obj\Debug\net8.0\ref\my-awesome-project.dll
